@@ -1,6 +1,6 @@
 Welcome to the E-porro wiki!
 
-LINK MIRO CANVAS: https://www
+LINK MIRO CANVAS: https://miro.com/app/board/uXjVKqJA3ds=/
 
 
 | Sección                     | Descripción                                                                                                                                   | Stakeholders                                      | ¿Entrega valor? |
