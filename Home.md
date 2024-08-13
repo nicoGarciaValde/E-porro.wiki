@@ -2,6 +2,17 @@ Welcome to the E-porro wiki!
 
 LINK MIRO CANVAS: https://miro.com/app/board/uXjVKqJA3ds=/
 
+Roles:
+
+José Carlos Hernandez -> Representante del producto.
+
+Aaron Nieves -> Scrum Master
+
+Edwin Silva -> Desarollador
+
+Nicolás García-> Desarollador
+
+
 
 | Sección                     | Descripción                                                                                                                                   | Stakeholders                                      | ¿Entrega valor? |
 |-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|-----------------|
